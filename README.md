@@ -2,11 +2,6 @@ NUCLEAR ENERGY OPERATING SYSTEM (NEOS)
 
 Quantum-Resistant, AI-Driven Operating System for Nuclear Energy Management
 
-<div align="center">https://img.shields.io/badge/license-MIT-blue.svg
-https://img.shields.io/badge/python-3.10%2B-green.svg
-https://img.shields.io/badge/contributions-welcome-brightgreen.svg
-https://img.shields.io/badge/safety-SIL4-red.svg
-https://img.shields.io/badge/security-quantum__resistant-purple.svg
 
 The world's first quantum-resistant operating system for nuclear energy applications
 
